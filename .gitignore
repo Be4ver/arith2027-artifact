@@ -1,0 +1,11 @@
+/tmp/
+/formal/.lake/
+/formal/lake-manifest.json
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.o
+*.obj
+*.exe
+/sieve

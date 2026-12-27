@@ -1,0 +1,57 @@
+{
+  "axioms": {
+    "Rotation.Align.Direct.invariant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rotation.Align.Direct.no_padding": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rotation.Align.Direct.prefix_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rotation.Align.Direct.prefix_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rotation.Align.Direct.through_twenty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rotation.Align.Direct.transitions": []
+  },
+  "checker": "1a86827e82ec6150c3be8aa42a21a455609de8df014ce2555fcfae99037e360a",
+  "lean": "4.24.0",
+  "sources": {
+    "DirectControl.lean": "7ce4f5bf6138f32d0a74c062bab028cadcae0aca12ccb914b52bbe8d7cd52829",
+    "Rotation/Align.lean": "4aa519bf448ec32671fdb32c092494546677d54762837a6b7bfe8b3b3b2fd0e8",
+    "Rotation/Balance.lean": "671d5d7db96962d806176674b79463713144eee7de9c3e079ba966b826b790df",
+    "Rotation/Basic.lean": "03709a43bd5e41f52ac5f94eb6671d464588ed3ca730b838f929706c653b4c46",
+    "Rotation/Binary.lean": "a9d7bafab4a7ca42578ceb8ac000f0f522222f6568c973bb30c58e14474ac0c1",
+    "Rotation/Boundary.lean": "9bcf15599e059248ffc3e85597ddb7949f0149d6802af572fb80335900ac579d",
+    "Rotation/Collision.lean": "dee56ab121de7510e98e86dfa5f73d4c163176e05dd694874d306f5b1665f93b",
+    "Rotation/Difference.lean": "1d7e8d936c6e79aa5fb25b176afe6b7699fb07060cf5af2c540af9b88ddd0483",
+    "Rotation/Existence.lean": "57618e1f8e0cacd24086d39d93bcf3649a2f87934f13a2b257d476a5b4bc81fb",
+    "Rotation/Fiber.lean": "e66f47f25decd28571d46eb80877ca4c95a9cf5b58660c52766dfd6948ac0bc5",
+    "Rotation/Fixed.lean": "e4af57d937b552e52690ca676f022f83d20321959f38fb2a5f0d832ac91cfd85",
+    "Rotation/FloatGrid.lean": "21f159592abefd23d0f49476cd337f2eadb81b3af6f14fec03d01c50103c6293",
+    "Rotation/Formats.lean": "6a5915d08e1fa49a33857f2682d6426aabe3674ec94acfbf67e2e54d6062b448",
+    "Rotation/GroupLoss.lean": "98eec4a1e1b71fc25696f196d2e5df7c07813a6a9450e2a3094e33d94daed2f8",
+    "Rotation/Guard.lean": "5e95361d90d6fbcf3e1f6c3a4b2f44f7ec0cfe2b439e3535e2f7390f68a0a874",
+    "Rotation/Jump.lean": "60c9bddce12e37aedcb73ba24f1ba3daf2125a9d90464fc2866a973aa9c2c473",
+    "Rotation/Local.lean": "4a886ee695d64fb8eb42837760fc06b768f3e7f1a92c2e7c15b10af74e1d6e1b",
+    "Rotation/NearTop.lean": "8ce8d378832ea5b3bc96b0f5401fd9a0fa3dd9d8f20096d45d70d621063a3d66",
+    "Rotation/Packing.lean": "e43a356f075a0312a9a3d407d8cb7a33891f3423395ab32867b2bf63ace047d6",
+    "Rotation/PanelPacking.lean": "bb0fa6e687dffa7fbfd79313fa834775d25e19759f21739a02b722286babf98b",
+    "Rotation/Panels.lean": "59d25c1f8f5432e086e19a910042a8cd1ea72670ee5b20e1b6bcbc1beb96fec8",
+    "Rotation/Steps.lean": "b971428550e13cf9ea0657ee476528ef0ec2b9907dfa94237211788572667ee2",
+    "Rotation/Trace.lean": "16486b440512510c498edb51d52f6ec879d4f92ae23f802efd59d35a31370611",
+    "Rotation/Upper.lean": "14c45b3b4629256e5414644f53c13eaafe79309e2e35411078b259af9646b2df",
+    "Rotation/Wide.lean": "9ab5334969f27e8587194c48408e437ea5f6b4192793472f868dc3b1c67cc0e7"
+  }
+}

@@ -1,0 +1,5913 @@
+{
+  "version": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "export": {
+    "rows": 1025,
+    "source_sha256": "78ca5fba20414aec033b77d0bba64829b8cc3bd4936a56e41c8c8423c7fdc309",
+    "csv_sha256": "e056a4b2e7e204a1eea169aa1ef9f5aa3efe3ab6de4d20d67bad75ea4500b430"
+  },
+  "dependencies": {
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+  },
+  "files": [
+    {
+      "module": "Rotation.Basic",
+      "file": "Rotation/Basic.lean",
+      "sha256": "03709a43bd5e41f52ac5f94eb6671d464588ed3ca730b838f929706c653b4c46",
+      "lines": 92,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Binary",
+      "file": "Rotation/Binary.lean",
+      "sha256": "a9d7bafab4a7ca42578ceb8ac000f0f522222f6568c973bb30c58e14474ac0c1",
+      "lines": 82,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Upper",
+      "file": "Rotation/Upper.lean",
+      "sha256": "14c45b3b4629256e5414644f53c13eaafe79309e2e35411078b259af9646b2df",
+      "lines": 99,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Existence",
+      "file": "Rotation/Existence.lean",
+      "sha256": "57618e1f8e0cacd24086d39d93bcf3649a2f87934f13a2b257d476a5b4bc81fb",
+      "lines": 71,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Collision",
+      "file": "Rotation/Collision.lean",
+      "sha256": "dee56ab121de7510e98e86dfa5f73d4c163176e05dd694874d306f5b1665f93b",
+      "lines": 104,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Packing",
+      "file": "Rotation/Packing.lean",
+      "sha256": "e43a356f075a0312a9a3d407d8cb7a33891f3423395ab32867b2bf63ace047d6",
+      "lines": 145,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Local",
+      "file": "Rotation/Local.lean",
+      "sha256": "4a886ee695d64fb8eb42837760fc06b768f3e7f1a92c2e7c15b10af74e1d6e1b",
+      "lines": 98,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Fiber",
+      "file": "Rotation/Fiber.lean",
+      "sha256": "e66f47f25decd28571d46eb80877ca4c95a9cf5b58660c52766dfd6948ac0bc5",
+      "lines": 73,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Jump",
+      "file": "Rotation/Jump.lean",
+      "sha256": "60c9bddce12e37aedcb73ba24f1ba3daf2125a9d90464fc2866a973aa9c2c473",
+      "lines": 124,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Balance",
+      "file": "Rotation/Balance.lean",
+      "sha256": "671d5d7db96962d806176674b79463713144eee7de9c3e079ba966b826b790df",
+      "lines": 78,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.NearTop",
+      "file": "Rotation/NearTop.lean",
+      "sha256": "8ce8d378832ea5b3bc96b0f5401fd9a0fa3dd9d8f20096d45d70d621063a3d66",
+      "lines": 138,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.FloatGrid",
+      "file": "Rotation/FloatGrid.lean",
+      "sha256": "21f159592abefd23d0f49476cd337f2eadb81b3af6f14fec03d01c50103c6293",
+      "lines": 89,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Steps",
+      "file": "Rotation/Steps.lean",
+      "sha256": "b971428550e13cf9ea0657ee476528ef0ec2b9907dfa94237211788572667ee2",
+      "lines": 132,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Formats",
+      "file": "Rotation/Formats.lean",
+      "sha256": "6a5915d08e1fa49a33857f2682d6426aabe3674ec94acfbf67e2e54d6062b448",
+      "lines": 86,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Fixed",
+      "file": "Rotation/Fixed.lean",
+      "sha256": "e4af57d937b552e52690ca676f022f83d20321959f38fb2a5f0d832ac91cfd85",
+      "lines": 113,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Difference",
+      "file": "Rotation/Difference.lean",
+      "sha256": "1d7e8d936c6e79aa5fb25b176afe6b7699fb07060cf5af2c540af9b88ddd0483",
+      "lines": 78,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Lattice",
+      "file": "Rotation/Lattice.lean",
+      "sha256": "f50f6d5188daddfa60f0f2bdc05a3bb677b3be69326867afef1b099aa896cdb0",
+      "lines": 95,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Chase",
+      "file": "Rotation/Chase.lean",
+      "sha256": "1cf9847c9b36d1c46aac64ba065de4761bbe4d6f3ff3a129f65f8f8971122f20",
+      "lines": 71,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.PackingStep",
+      "file": "Rotation/PackingStep.lean",
+      "sha256": "d22ab0c4372910f361d3f31c5b1de9d35a6b7e9185c8153a86b4504499d71d85",
+      "lines": 112,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Binade",
+      "file": "Rotation/Binade.lean",
+      "sha256": "39683369ee07192955cef4e1073231ff0b9ef22e1b9defe16cecf2f3fed24e6b",
+      "lines": 108,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.RelativeMinor",
+      "file": "Rotation/RelativeMinor.lean",
+      "sha256": "66f6b4dc5ff44dff5ae1e6fb9a948ae9d4403bb8e318957e9147cdec55dd903b",
+      "lines": 63,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Budget",
+      "file": "Rotation/Budget.lean",
+      "sha256": "d81a0293cdc3b83f4b1f5bc328bfc3e5eafd64236d23c83cd3a57b7aa7086c3f",
+      "lines": 112,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BinadeCount",
+      "file": "Rotation/BinadeCount.lean",
+      "sha256": "95bca873bd6f6f2b4c5679b3d6767b3ee490ca689883bb7ce3d11f636247f210",
+      "lines": 111,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BinadeRow",
+      "file": "Rotation/BinadeRow.lean",
+      "sha256": "b079f686d56adf954c64fc86d2ad8f0753f484ed36fdc460f9d326b08624aaea",
+      "lines": 64,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BinadeSide",
+      "file": "Rotation/BinadeSide.lean",
+      "sha256": "381e641abf9dee09d4c59072ec2cf67f03d0dd69008efc9429b952564c946cb5",
+      "lines": 102,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Matrix",
+      "file": "Rotation/Matrix.lean",
+      "sha256": "2646a44a65fbefe9d23d73a529170aabf957f81a276cc5b9383b76a5eb0d803b",
+      "lines": 104,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.GridSlots",
+      "file": "Rotation/GridSlots.lean",
+      "sha256": "849febc575e36d46b606615bc61c1d4e41da105e218fd20dcd82065275367f2e",
+      "lines": 79,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Mixture",
+      "file": "Rotation/Mixture.lean",
+      "sha256": "4c1647c1b4c60d4be18bd3a9bf1d5c7ccfe08760d67a82173a1dac30940ea604",
+      "lines": 108,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Spread",
+      "file": "Rotation/Spread.lean",
+      "sha256": "05dfb252c3547e374b4108200fa9c9ce013876c79b6146f098c45bfeb30efab5",
+      "lines": 64,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SignedSample",
+      "file": "Rotation/SignedSample.lean",
+      "sha256": "f93ad9afa9dd00626fe55681ee72f05e8dca983c2bdab3f95eaf5188909cc910",
+      "lines": 141,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Balanced",
+      "file": "Rotation/Balanced.lean",
+      "sha256": "958745e510a27c3bd41b3b6a7ed0e6e73428bb115ea92b9ee01ef31c054c6dbc",
+      "lines": 84,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Minimax",
+      "file": "Rotation/Minimax.lean",
+      "sha256": "ada2f5c393a130b39d242d62c9056692820b4455aa6c0221cc580a2cf43a9a6f",
+      "lines": 62,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SignedCode",
+      "file": "Rotation/SignedCode.lean",
+      "sha256": "adf0257064ecbaab662fafa5247303738a95ea33fdd411be5e949648f9e6991d",
+      "lines": 138,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BinaryGrid",
+      "file": "Rotation/BinaryGrid.lean",
+      "sha256": "2dce0803dbb8f488fdcef2560ad5a15960e4585c3e2abf3ce2e67691bbcd8643",
+      "lines": 61,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BinadeBound",
+      "file": "Rotation/BinadeBound.lean",
+      "sha256": "c51080c1b01da83fe20156003730bc919df799b4dc1a6f0dc24f06dadcef8a96",
+      "lines": 101,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseChecks",
+      "file": "Rotation/ChaseChecks.lean",
+      "sha256": "6ee9cc2038ad05f655880388c6238b19937184863bf9214040721ade090fd263",
+      "lines": 114,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseTrack",
+      "file": "Rotation/ChaseTrack.lean",
+      "sha256": "412c833649af58f84f20440e4698fd67b330ac524ab7111b386d76b453bfcd13",
+      "lines": 75,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseScale",
+      "file": "Rotation/ChaseScale.lean",
+      "sha256": "2d528cfcb2f468da618f5d7df816216dd6fac6d5670595bce85fbb88c905583c",
+      "lines": 100,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseEdge",
+      "file": "Rotation/ChaseEdge.lean",
+      "sha256": "786dcc9444a7d46621d2d83c8b1771e697fc13435425564b86b734f8b3cb9ad5",
+      "lines": 99,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseReject",
+      "file": "Rotation/ChaseReject.lean",
+      "sha256": "17b507702f0477c3a5109c0066738e49788e9f920013ba8922b487d2ebd79266",
+      "lines": 68,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseStrip",
+      "file": "Rotation/ChaseStrip.lean",
+      "sha256": "5f955ae893cdb5eb0a4fa008f080bc87bda24f3ebb2a8bb456ba457c9d495693",
+      "lines": 62,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseFold",
+      "file": "Rotation/ChaseFold.lean",
+      "sha256": "2be8e4543b4429a7e315f7dd3bc8997ce9a1a21e3ae8f018ee6df0a4f32da4ee",
+      "lines": 137,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ChaseBound",
+      "file": "Rotation/ChaseBound.lean",
+      "sha256": "286fe8c3821eacfbfd5a500f099ff9dc34ba3be60cd3c2ead3b1c44e3ac8c8a5",
+      "lines": 93,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Moving",
+      "file": "Rotation/Moving.lean",
+      "sha256": "ae31394395c907db24cb87a96c960115c7e5ce3791252468ffb825a7bcffe4f2",
+      "lines": 56,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TwoRisk",
+      "file": "Rotation/TwoRisk.lean",
+      "sha256": "8849e1693e4c0c7358880e9b4b4c85bf545a839b8c6efb75714ec900e990ca3f",
+      "lines": 89,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TwoLattice",
+      "file": "Rotation/TwoLattice.lean",
+      "sha256": "b5fb960f25f7869347b680ea389781b5558d537b2f3e89ee483589b941223d5e",
+      "lines": 90,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TwoChoice",
+      "file": "Rotation/TwoChoice.lean",
+      "sha256": "e0c05effbe84f11a3f357ce7179954b2b44dc8cb006cbca5ba90acca5ff6bbbc",
+      "lines": 72,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TwoRegion",
+      "file": "Rotation/TwoRegion.lean",
+      "sha256": "f4b1dd3407246d8094bec44727a851a811ab8a19004de00e08a7469b1c27e296",
+      "lines": 51,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TwoUpper",
+      "file": "Rotation/TwoUpper.lean",
+      "sha256": "85e8c4fb21e7521b6b5511ca40532c6ae502cb207045dabea767499332cc0f15",
+      "lines": 80,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TightUpper",
+      "file": "Rotation/TightUpper.lean",
+      "sha256": "e05d06fbaaf44e55695bb6a8dc601db1c2530bc40b4dc82a0be9b1285f71bc5b",
+      "lines": 109,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Continuum",
+      "file": "Rotation/Continuum.lean",
+      "sha256": "268969f8f3d657783beba7ec151aea58740c8e1a02ae5f4f582658168b451dfd",
+      "lines": 71,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ReferenceScore",
+      "file": "Rotation/ReferenceScore.lean",
+      "sha256": "851b451ef0001bc2eb6c2e6e02b228af03fe010d2c731319a535aa9e42b7335c",
+      "lines": 132,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.VectorTest",
+      "file": "Rotation/VectorTest.lean",
+      "sha256": "8c98c1247e0b8e53f5ab2ca9398e8cde2e8fb26a56c1d3ae8bf7046803900b82",
+      "lines": 91,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SlotTest",
+      "file": "Rotation/SlotTest.lean",
+      "sha256": "4a3fac5165095c8dfbb04c50d097c4633b59614d8b73434bc73191a2df660311",
+      "lines": 53,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Reserve",
+      "file": "Rotation/Reserve.lean",
+      "sha256": "891746fb7d2c20bb2d3995348e743e19dea4772d5602f95eb4593213138e5683",
+      "lines": 70,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.MassTest",
+      "file": "Rotation/MassTest.lean",
+      "sha256": "649b4071f115694dabce8f97be9d95c1c7252ca49f7cc3c1f681633bb1940eee",
+      "lines": 80,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SignedOpt",
+      "file": "Rotation/SignedOpt.lean",
+      "sha256": "2a0650d5f93d9340226a2fa82adb49b445519829df85f524a7276f66e652463c",
+      "lines": 87,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.MassIntervals",
+      "file": "Rotation/MassIntervals.lean",
+      "sha256": "a65438ea030f6d3630679a770ce5099a1a166f9ac686537a9a5361028180f427",
+      "lines": 92,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ShortSlots",
+      "file": "Rotation/ShortSlots.lean",
+      "sha256": "677327eba57c2d0eb0f29e8fd3aa42c5cf117ec6d2f660f127830a2ec1276480",
+      "lines": 111,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ShortTest",
+      "file": "Rotation/ShortTest.lean",
+      "sha256": "b41ab2290a1f6edac7c436707acc659c77654b983677d9dc6e1662f2ea400c52",
+      "lines": 87,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.MassBound",
+      "file": "Rotation/MassBound.lean",
+      "sha256": "a01d16bfca4cab2cec573d947147880f3ccf87f10071a3c3e9a42b317eadf6be",
+      "lines": 98,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ShortGrid",
+      "file": "Rotation/ShortGrid.lean",
+      "sha256": "878e3afa83e0c4c09fa35a6e6e97f1225fe34992cae1c3597ac2e73f77838025",
+      "lines": 104,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.EightCount",
+      "file": "Rotation/EightCount.lean",
+      "sha256": "c3e710081cc541fda62ff42601ba55fdc762a4bf06a15594626f6f990088b1c3",
+      "lines": 155,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.EightCharge",
+      "file": "Rotation/EightCharge.lean",
+      "sha256": "5e241f9c3987ae84680fca568610e8dcb28cacd5e61607e4b78a01871cfdaa93",
+      "lines": 98,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.EightGrid",
+      "file": "Rotation/EightGrid.lean",
+      "sha256": "6cd20cc0f02dedd5eb6dc39108984321fb7f79eedb0a5a4fd8d86a53d877b962",
+      "lines": 106,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.FiniteRound",
+      "file": "Rotation/FiniteRound.lean",
+      "sha256": "926686c059995b242549661d6de41d95552d50d81141315b841e356f9790c599",
+      "lines": 67,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.FinalRounding",
+      "file": "Rotation/FinalRounding.lean",
+      "sha256": "1022b0ca890779abf55f763e407babb23eccccc1a44a6947522097814fcacecf",
+      "lines": 114,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ShortRound",
+      "file": "Rotation/ShortRound.lean",
+      "sha256": "28cd8a68ee8e050eac53773b285f1ab93bd8da20d083524c8ede3eb662e1f5ed",
+      "lines": 78,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.FiniteDot",
+      "file": "Rotation/FiniteDot.lean",
+      "sha256": "50b3974a08606b068fe28cdd4ea2decfe5ab57f302a9ae4a73bfa2239211e3a4",
+      "lines": 108,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SeventeenPPM",
+      "file": "Rotation/SeventeenPPM.lean",
+      "sha256": "1be4ace3138479826c86b221b1187e8bf86998d9b99cfa9a5f8c1320611e8eb7",
+      "lines": 45,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Wide",
+      "file": "Rotation/Wide.lean",
+      "sha256": "9ab5334969f27e8587194c48408e437ea5f6b4192793472f868dc3b1c67cc0e7",
+      "lines": 83,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Align",
+      "file": "Rotation/Align.lean",
+      "sha256": "4aa519bf448ec32671fdb32c092494546677d54762837a6b7bfe8b3b3b2fd0e8",
+      "lines": 62,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.GroupLoss",
+      "file": "Rotation/GroupLoss.lean",
+      "sha256": "98eec4a1e1b71fc25696f196d2e5df7c07813a6a9450e2a3094e33d94daed2f8",
+      "lines": 100,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Trace",
+      "file": "Rotation/Trace.lean",
+      "sha256": "16486b440512510c498edb51d52f6ec879d4f92ae23f802efd59d35a31370611",
+      "lines": 46,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Panels",
+      "file": "Rotation/Panels.lean",
+      "sha256": "59d25c1f8f5432e086e19a910042a8cd1ea72670ee5b20e1b6bcbc1beb96fec8",
+      "lines": 84,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Guard",
+      "file": "Rotation/Guard.lean",
+      "sha256": "5e95361d90d6fbcf3e1f6c3a4b2f44f7ec0cfe2b439e3535e2f7390f68a0a874",
+      "lines": 117,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Copies",
+      "file": "Rotation/Copies.lean",
+      "sha256": "128bac348fbbb4885d015468d8b9111b20945b32805c457556cf709020354767",
+      "lines": 101,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Bridge",
+      "file": "Rotation/Bridge.lean",
+      "sha256": "083b96fba15791f7705423128019d1d79fbfc64497e4e4628334c4f4fb2e8de8",
+      "lines": 47,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Feedback",
+      "file": "Rotation/Feedback.lean",
+      "sha256": "561c4a676b264246c194d3f94e05e691468a6178050a93e6e51d93522f235036",
+      "lines": 157,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Probe",
+      "file": "Rotation/Probe.lean",
+      "sha256": "4cabcb93f65e09420783b077c91e434b3357c7cc83ea0e4d8f5ae09618fa33e2",
+      "lines": 46,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Separate",
+      "file": "Rotation/Separate.lean",
+      "sha256": "482628c2c8056fc2acba53a9631895b68adfbd36b81aa3ea53b8d6f88bfe94fc",
+      "lines": 34,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Window",
+      "file": "Rotation/Window.lean",
+      "sha256": "851a89ae7b8eb26459bb448ec5b5bafbdc545db84e49d1a6bd22bed70079fa0b",
+      "lines": 123,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.HalfSource",
+      "file": "Rotation/HalfSource.lean",
+      "sha256": "a74da7ef669187b5a8eb8bba3be51eafbb086138b2ad45bc1683123b2ee629f1",
+      "lines": 70,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Boundary",
+      "file": "Rotation/Boundary.lean",
+      "sha256": "9bcf15599e059248ffc3e85597ddb7949f0149d6802af572fb80335900ac579d",
+      "lines": 35,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ThreeTicks",
+      "file": "Rotation/ThreeTicks.lean",
+      "sha256": "f8afeeb3b205b034ac1e508a566efb2d102beead1cdcafa260a4a7fbffd2ea52",
+      "lines": 85,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TickChange",
+      "file": "Rotation/TickChange.lean",
+      "sha256": "0c630aa067fe1c7604900300a6fe6fc10bfb4284f74ffe0b9347b95ea1268d0f",
+      "lines": 79,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TickAxis",
+      "file": "Rotation/TickAxis.lean",
+      "sha256": "2c39cadc0f29e2ca84f12c5e62036ed13f04cd207f4c4a4e439374e1d69de7ec",
+      "lines": 61,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.TickTest",
+      "file": "Rotation/TickTest.lean",
+      "sha256": "dcbccd91d2364b2ba9d2b42ee72f32a673b0a2dc951c550c38f5813cf1dd1461",
+      "lines": 96,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.IntegerShell",
+      "file": "Rotation/IntegerShell.lean",
+      "sha256": "bae65a59c6d5132ab208d890c52d82fbd8095d14855acab5c34b922427357d8c",
+      "lines": 68,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.UnitShell",
+      "file": "Rotation/UnitShell.lean",
+      "sha256": "80ee2cf3f96a4f7a1a7a1e2ee7b342fc6fc5f81f0983d8499f59df1bba5858f0",
+      "lines": 86,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Dual",
+      "file": "Rotation/Dual.lean",
+      "sha256": "edb5b22cd8260b5964dbabd851bcac052fbe0a7047cf67401932de3bb8ab6f44",
+      "lines": 67,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Parity",
+      "file": "Rotation/Parity.lean",
+      "sha256": "26c18fa5ac4f5555015c003a1169a7dd6e1668ba0cce0a3c18f85eb0b9bf3cd3",
+      "lines": 73,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Preserving",
+      "file": "Rotation/Preserving.lean",
+      "sha256": "ea72be6c10240942373f12f26445ef6b37b44b43aa749bd918dbe7b858336ced",
+      "lines": 68,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Oblique",
+      "file": "Rotation/Oblique.lean",
+      "sha256": "1bb31edc3227f841c3efb165f71661daa7ef676c2fc56598ed45cf6d5a62be5f",
+      "lines": 91,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Rounded",
+      "file": "Rotation/Rounded.lean",
+      "sha256": "4002357a340022a386f2c4aefa927b1a04aca3df5ebbc8c8f3137211804df069",
+      "lines": 81,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SevenShell",
+      "file": "Rotation/SevenShell.lean",
+      "sha256": "7fffbf5474d3ed4f131a9804094362e2a1d0a67386fb57c3cec69c65580e07e7",
+      "lines": 93,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SevenSteps",
+      "file": "Rotation/SevenSteps.lean",
+      "sha256": "bf07beaaffaeecf87c5a032f2f34ab0473c3bb56b6afc41f392844926d617121",
+      "lines": 57,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.NineShell",
+      "file": "Rotation/NineShell.lean",
+      "sha256": "004b0163baaa554c5d186171b03d2f60d9b7a6051ff4fb60d5ff40c7364d3ebf",
+      "lines": 86,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.OneDiagonal",
+      "file": "Rotation/OneDiagonal.lean",
+      "sha256": "5a9061805569ee714f905927853609d531bc2864a145c7cc8b0520280526120e",
+      "lines": 57,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Edges",
+      "file": "Rotation/Edges.lean",
+      "sha256": "2de002152e188d9cb4d2c71092f13c8c1b1d254c31652a409c8129d869c3f08b",
+      "lines": 63,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Allowance",
+      "file": "Rotation/Allowance.lean",
+      "sha256": "a9f3d8e45617080d1469917a40a4b4aca1d79fd4fe8304032f33fbd6dfbb55ae",
+      "lines": 37,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Correction",
+      "file": "Rotation/Correction.lean",
+      "sha256": "d3854968165206a9cb20578d144b0ac2296c3194f2eb2c92649ce953edd20d6e",
+      "lines": 48,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.AdjustedEdges",
+      "file": "Rotation/AdjustedEdges.lean",
+      "sha256": "304a63177b3a3b12d479b136878efc70e996fd488d914f62b151555b9c90742e",
+      "lines": 27,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.GridBound",
+      "file": "Rotation/GridBound.lean",
+      "sha256": "da6385806ee98541fe61819f78ab39bfc21cd8eff977742854d983947df2bead",
+      "lines": 59,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Saturation",
+      "file": "Rotation/Saturation.lean",
+      "sha256": "586b612fa365c103c85f52fe2575d288a6d70503686a6ed1ca018e58d1fd3262",
+      "lines": 29,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Odd",
+      "file": "Rotation/Odd.lean",
+      "sha256": "55f3a81106d805b529c9cb6bf312554b78f777f2147a74d57408d11082b14599",
+      "lines": 111,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Calibration",
+      "file": "Rotation/Calibration.lean",
+      "sha256": "3c49d4cc17333da1d2eeb305d332d80b200b313547072ce039f1a34e20578ebb",
+      "lines": 98,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.CalibratedRisk",
+      "file": "Rotation/CalibratedRisk.lean",
+      "sha256": "43d7700ae58192bc97224f1af7d0ea0dd3c4e38d10519d5040beb221c7e72c3a",
+      "lines": 68,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.CommonWeight",
+      "file": "Rotation/CommonWeight.lean",
+      "sha256": "ad8448a086307f4fae3caae161d9e454b2426163cf32f21b55f7479318bf7e8e",
+      "lines": 59,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightNet",
+      "file": "Rotation/WeightNet.lean",
+      "sha256": "9aa1ea2b5d9555edec694a0b4e450130c4bf75e5adc7cd45e5a061f7d36aa29b",
+      "lines": 75,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightLower",
+      "file": "Rotation/WeightLower.lean",
+      "sha256": "c073e781b74a34cff2c10639662b420ce1bbb1fb98587a0f87d90f42ce725487",
+      "lines": 105,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightUpper",
+      "file": "Rotation/WeightUpper.lean",
+      "sha256": "0638a8b92a32972265e0578c8fe217883fbe6efdd6ccaddfde7aaacce534f58b",
+      "lines": 114,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightBound",
+      "file": "Rotation/WeightBound.lean",
+      "sha256": "39f8463a3c6e38c15e92a92d6d94711cff54ea5cd73ba2133e6f49ead63078cf",
+      "lines": 101,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightCount",
+      "file": "Rotation/WeightCount.lean",
+      "sha256": "4c11377a1fa7ba195f059d0dc5b4db5dd3e223a428b853ebb07d04eb5290e789",
+      "lines": 80,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Pell",
+      "file": "Rotation/Pell.lean",
+      "sha256": "725d8d09a4204036f447cc36fac2187a74e67d6730b088efd9e9afed7ab97054",
+      "lines": 95,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Regimes",
+      "file": "Rotation/Regimes.lean",
+      "sha256": "be8a21b87a4918c7636940ce455722cc98bcf446359579bd36bc4527823b95da",
+      "lines": 52,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WeightScale",
+      "file": "Rotation/WeightScale.lean",
+      "sha256": "388240e3e97d7c84389bc814cc3061ee1d5f6f665ac63abb5a5b7e5b88bc4e95",
+      "lines": 53,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Working",
+      "file": "Rotation/Working.lean",
+      "sha256": "b5d595d7c13bb5ee59dbb471983f0f734bc6ec0f4ad63e352a654100e6d19b33",
+      "lines": 144,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.WorkRate",
+      "file": "Rotation/WorkRate.lean",
+      "sha256": "f687563e55e7b4dfe02187effcb7b58489d4d3aa57f3ce6b3d782fb3239c7e6b",
+      "lines": 97,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.BandTest",
+      "file": "Rotation/BandTest.lean",
+      "sha256": "8475d9c278972f805b0fc773972bed39dcde37ffce36064b051ddfb50d21a803",
+      "lines": 90,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SmallSlope",
+      "file": "Rotation/SmallSlope.lean",
+      "sha256": "cf92bac90de871b473cbedc346723a027fc3db211f120f8b260c8b3e0b4eb84e",
+      "lines": 100,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Slopes",
+      "file": "Rotation/Slopes.lean",
+      "sha256": "5691ab7ce3446b23374addfc7b6455e8ece34f823b243dbf2ec6814901eafb79",
+      "lines": 129,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.DetTick",
+      "file": "Rotation/DetTick.lean",
+      "sha256": "263ca20414f578e30a068ee81c78d1c4bd1c4b34d4ab4a57b4524673754afe90",
+      "lines": 67,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.RoundedBand",
+      "file": "Rotation/RoundedBand.lean",
+      "sha256": "63b9ab85d7a5bc8d33acfa930cefa36f381b3ad7414905818f404e8ab4a77846",
+      "lines": 122,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Rate",
+      "file": "Rotation/Rate.lean",
+      "sha256": "caa0b1504d7c8da47628a7df13396f4c3d209aecde7c46670f5bfe9c3bca9e23",
+      "lines": 73,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Inverse",
+      "file": "Rotation/Inverse.lean",
+      "sha256": "dd01b11b55f7b36b7d3b180a73871385a67bca277e29115088f195364ecc03ac",
+      "lines": 128,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Wedge",
+      "file": "Rotation/Wedge.lean",
+      "sha256": "299029ded42bd8761ebeacd715132a5c6fdf3a2fd0c95b8fd8ba90b433123806",
+      "lines": 71,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Profile",
+      "file": "Rotation/Profile.lean",
+      "sha256": "9a0e7ecb81d261ddb9b3050c232fdbb5e39115136bebcce086cfa3d8b88631f5",
+      "lines": 95,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.ExactSubset",
+      "file": "Rotation/ExactSubset.lean",
+      "sha256": "597ee0fb7fbdb1c8ea8d7be3658a98e09c032c958b89ccb8ef4f7f23c5f2e471",
+      "lines": 73,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.DualHalf",
+      "file": "Rotation/DualHalf.lean",
+      "sha256": "7705cfb5459c2f29ff6a4e9679e6d2e461bd731c8ae3cdc53295be7c73697efa",
+      "lines": 80,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Witness",
+      "file": "Rotation/Witness.lean",
+      "sha256": "b01f3ccae2e5c1aeb83f44729f37873f8fdbb0a416c85d0924f05859459675be",
+      "lines": 93,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Lower",
+      "file": "Rotation/Lower.lean",
+      "sha256": "0a01c74fd87228098e3563e314963ced087350bd98489ab120ad64e27beee1f0",
+      "lines": 76,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Anchor",
+      "file": "Rotation/Anchor.lean",
+      "sha256": "074f9a511fed53eca6f4207f6959d02aee53b800ef54d16f4426194cae244032",
+      "lines": 143,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Strip",
+      "file": "Rotation/Strip.lean",
+      "sha256": "c3790b0af18ddced08ee9f5ffbd47ce674cff8cd33618ed1f8839c22443efcdb",
+      "lines": 129,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.SharpPack",
+      "file": "Rotation/SharpPack.lean",
+      "sha256": "794cd0eb1840ebb59ea5365ccf0c3d6a033d68cf4a81c733a957207cc0966d01",
+      "lines": 122,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.Strong",
+      "file": "Rotation/Strong.lean",
+      "sha256": "e49d58b86df360949a8e43504120912c2d817f812f9fa0c6a92f39cf353c49f0",
+      "lines": 150,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation.PanelPacking",
+      "file": "Rotation/PanelPacking.lean",
+      "sha256": "bb0fa6e687dffa7fbfd79313fa834775d25e19759f21739a02b722286babf98b",
+      "lines": 153,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": []
+    },
+    {
+      "module": "Rotation",
+      "file": "Rotation.lean",
+      "sha256": "413f1eab4b05ba0034b599eda3b506f0f49b5d1a218bae0227e2350bc0c7fd59",
+      "lines": 305,
+      "status": "passed",
+      "warnings": 0,
+      "errors": 0,
+      "messages": [
+        {
+          "caption": "",
+          "data": "'Rotation.Two.phase_interval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 97
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 97
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.tighter' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 98
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 98
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.finite_190' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 99
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 99
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.at_23' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 100
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 100
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.limsup_190' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 101
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 101
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.interval_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 102
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 102
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.Reference.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 103
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 103
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.Reference.budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 104
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 104
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.Reference.reference_word' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 105
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 105
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.Reference.reference_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 106
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 106
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.moving_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 107
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 107
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.moving_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 108
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 108
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 109
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 109
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.continuum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 110
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 110
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.floor_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 111
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 111
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.keep' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 112
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 112
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 113
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 113
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 114
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 114
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.Funds.net' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 115
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 115
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.Eight.tune' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 116
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 116
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signedBound.eight_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 117
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 117
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signedBound.oriented_eight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 118
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 118
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.eight_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 119
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 119
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.saturation8' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 120
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 120
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Finite.seventeen_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 121
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 121
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.chop_nonexpansive_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 122
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 122
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 123
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 123
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Envelope.good' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 124
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 124
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Envelope.limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 125
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 125
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.panel_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 126
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 126
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.both_masses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 127
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 127
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.guarded_low_first' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 128
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 128
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.product' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 129
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 129
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.block32' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 130
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 130
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.exact_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 131
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 131
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.four_groups' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 132
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 132
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.uniform_failure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 133
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 133
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.member_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 134
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 134
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 135
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 135
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.same' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 136
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 136
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.mass_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 137
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 137
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 138
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 138
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.four_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 139
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 139
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.single' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 140
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 140
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Feedback.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 141
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 141
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Probe.midpoint' depends on axioms: [propext]",
+          "endPos": {
+            "column": 6,
+            "line": 142
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 142
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Probe.separates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 143
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 143
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.weighted_loss' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 144
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 144
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.separate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 145
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 145
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.chase' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 147
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 147
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Band.steps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 148
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 148
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Band.volume' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 149
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 149
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.medium_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 150
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 150
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.fine_ok' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 151
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 151
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Track.jump' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 152
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 152
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Track.volume' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 153
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 153
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Track.scales' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 154
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 154
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Track.test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 155
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 155
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.Track.reject' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 156
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 156
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.strip' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 157
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 157
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 158
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 158
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.thin_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 159
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 159
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 160
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 160
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.seven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 161
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 161
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 162
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 162
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.binary_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 163
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 163
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Chase.bfloat_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 164
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 164
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Window.one_word' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 165
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 165
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Window.edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 166
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 166
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.ppm11' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 167
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 167
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.box' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 168
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 168
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 169
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 169
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.axis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 170
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 170
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.force_axis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 171
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 171
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.unseen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 172
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 172
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Ticks.seven_tests' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 173
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 173
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Boundary.sixteen' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 174
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 174
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Boundary.seventeen' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 175
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 175
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.HalfSource.select' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 176
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 176
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.HalfSource.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 177
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 177
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.minor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 178
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 178
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.either_side' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 179
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 179
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.wide_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 180
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 180
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.coarse_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 181
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 181
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 182
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 182
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.change' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 183
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 183
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.overflow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 184
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 184
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 185
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 185
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.relative_half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 186
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 186
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.relative_third' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 187
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 187
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.binary_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 188
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 188
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Phase.bfloat_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 189
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 189
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.set_scale' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 190
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 190
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.opposed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 191
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 191
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.choose_score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 192
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 192
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.score' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 193
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 193
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 194
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 194
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.regions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 195
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 195
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.encode' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 196
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 196
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.common_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 197
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 197
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Two.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 198
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 198
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.tune_short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 199
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 199
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.reserve_short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 200
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 200
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.safe_masses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 201
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 201
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.short_account' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 202
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 202
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signedBound.short_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 203
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 203
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.short_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 204
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 204
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.binary_short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 205
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 205
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.short_mono' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 206
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 206
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.saturation11' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 207
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 207
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.short_moderate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 208
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 208
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.ppm16' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 209
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 209
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.short_ten_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 210
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 210
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.nine_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 211
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 211
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Seven.certificate' depends on axioms: [propext]",
+          "endPos": {
+            "column": 6,
+            "line": 212
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 212
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Seven.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 213
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 213
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Seven.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 214
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 214
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Seven.seven_steps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 215
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 215
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Finite.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 216
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 216
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Finite.project' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 217
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 217
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Finite.ten_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 218
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 218
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Finite.nine_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 219
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 219
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 220
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 220
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.step_grid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 221
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 221
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.panel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 222
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 222
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.finite_panels' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 223
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 223
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 224
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 224
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 225
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 225
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.low_first' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 226
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 226
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.group_error' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 227
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 227
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 228
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 228
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.composed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 229
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 229
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.tune_two_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 231
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 231
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.mass_account' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 232
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 232
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signedBound.mass_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 233
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 233
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signedBound.interval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 234
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 234
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.interval_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 235
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 235
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.mass_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 236
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 236
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.binary_mass' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 237
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 237
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 238
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 238
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.saturation33' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 239
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 239
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.moderate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 240
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 240
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.ppm128' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 241
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 241
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.one_round' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 242
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 242
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.final_failure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 243
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 243
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.ten_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 244
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 244
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.one_ppm' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 245
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 245
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Nine.certificate' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 246
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 246
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Nine.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 247
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 247
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Nine.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 248
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 248
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Nine.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 249
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 249
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.Nine.one_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 250
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 250
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.reserve_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 251
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 251
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.tune_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 252
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 252
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.grid_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 253
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 253
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.binary_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 254
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 254
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.odd_risk' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 255
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 255
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.scaled_risk' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 256
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 256
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 257
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 257
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.positive_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 258
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 258
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.positive_values' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 259
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 259
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 260
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 260
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.floor_mix' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 261
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 261
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signed_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 262
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 262
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Gemm.signed_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 263
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 263
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.CommonWeight.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 264
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 264
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.CommonWeight.common_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 265
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 265
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Weight.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 266
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 266
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Weight.rational_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 267
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 267
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Weight.pell_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 268
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 268
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Weight.variable_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 269
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 269
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Lattice.rounded_band' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 270
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 270
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.three_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 271
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 271
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Shell.certificate' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 272
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 272
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Work.work_error' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 273
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 273
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Work.rot128' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 274
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 274
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Work.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 275
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 275
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 276
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 276
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.balanced_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 277
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 277
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Fixed.fixed_angle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 278
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 278
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Fixed.collision' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 279
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 279
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.small_two_products' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 280
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 280
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Local.near_top' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 281
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 281
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Local.binary16_to_binary32' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 282
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 282
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Local.forty_eight_steps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 283
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 283
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.two_products' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 284
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 284
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 285
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 285
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 286
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 286
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.rotation_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 287
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 287
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Local.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 288
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 288
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.exact_subset' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 289
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 289
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.preservation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 290
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 290
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.rounding_functions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 291
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 291
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.all_half_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 292
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 292
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.one_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 293
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 293
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Dual.preserving_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 294
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 294
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.parity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 295
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 295
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.even_main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 296
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 296
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.even_tail' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 297
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 297
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.bound_main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 298
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 298
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.repr_even' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 299
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 299
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.grid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 300
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 300
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.compact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 301
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 301
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.right_justified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+          "endPos": {
+            "column": 6,
+            "line": 302
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 302
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.nine' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 303
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 303
+          },
+          "severity": "information"
+        },
+        {
+          "caption": "",
+          "data": "'Rotation.Align.Packing.twenty' does not depend on any axioms",
+          "endPos": {
+            "column": 6,
+            "line": 304
+          },
+          "fileName": "Rotation.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 0,
+            "line": 304
+          },
+          "severity": "information"
+        }
+      ]
+    }
+  ],
+  "axioms": {
+    "Rotation.Two.phase_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.tighter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.finite_190": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.at_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.limsup_190": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.interval_limsup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.Reference.profiles": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.Reference.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.Reference.reference_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.Reference.reference_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.moving_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.moving_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.interval_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.continuum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.floor_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.keep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.reserve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.charge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.Funds.net": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.Eight.tune": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signedBound.eight_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signedBound.oriented_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.eight_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.saturation8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Finite.seventeen_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.chop_nonexpansive_at_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.fresh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Envelope.good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Envelope.limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.panel_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.both_masses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.guarded_low_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.block32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.exact_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.four_groups": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.uniform_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.member_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.mass_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.four_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Feedback.repeated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Probe.midpoint": [
+      "propext"
+    ],
+    "Rotation.Align.Probe.separates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.weighted_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.separate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.chase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Band.steps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Band.volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.medium_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.fine_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Track.jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Track.volume": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Track.scales": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Track.test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.Track.reject": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.normalize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.thin_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.seven_eighths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.two_thirds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.binary_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Chase.bfloat_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Window.one_word": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Window.edges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.ppm11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.force_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.unseen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Ticks.seven_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Boundary.sixteen": [],
+    "Rotation.Align.Boundary.seventeen": [],
+    "Rotation.HalfSource.select": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.HalfSource.upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.minor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.either_side": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.wide_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.coarse_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.overflow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.relative_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.relative_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.binary_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Phase.bfloat_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.set_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.opposed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.choose_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.regions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.encode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.common_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Two.minimax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.tune_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.reserve_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.safe_masses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.short_account": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signedBound.short_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.short_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.binary_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.short_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.saturation11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.short_moderate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.ppm16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.short_ten_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.nine_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Seven.certificate": [
+      "propext"
+    ],
+    "Rotation.Shell.Seven.excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Seven.aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Seven.seven_steps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Finite.nearby": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Finite.project": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Finite.ten_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Finite.nine_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.on_grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.step_grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.panel_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.finite_panels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.preserve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.small_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.low_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.group_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.accumulate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.composed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.tune_two_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.mass_account": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signedBound.mass_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signedBound.interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.interval_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.mass_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.binary_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.mass_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.saturation33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.moderate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.ppm128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.one_round": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.final_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.ten_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.one_ppm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Nine.certificate": [],
+    "Rotation.Shell.Nine.excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Nine.aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Nine.inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.Nine.one_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.reserve_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.tune_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.grid_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.binary_saturation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.odd_risk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.scaled_risk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.calibrate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.positive_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.positive_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.floor_mix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signed_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Gemm.signed_sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.CommonWeight.preserves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.CommonWeight.common_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Weight.sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Weight.rational_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Weight.pell_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Weight.variable_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Lattice.rounded_band": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.three_anchors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Shell.certificate": [],
+    "Rotation.Work.work_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Work.rot128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Work.balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.minimax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.balanced_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Fixed.fixed_angle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Fixed.collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.small_two_products": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Local.near_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Local.binary16_to_binary32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Local.forty_eight_steps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.two_products": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.sharp_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.weighted_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.rotation_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Local.rigidity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.exact_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.preservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.rounding_functions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.all_half_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.one_anchor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Dual.preserving_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.even_main": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.even_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.bound_main": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.repr_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.right_justified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rotation.Align.Packing.nine": [],
+    "Rotation.Align.Packing.twenty": []
+  },
+  "tool_sha256": "4f6632455e8386b0958767f31411ac33b1ec2a9c76eab4e438893428301dd78e",
+  "settings": {
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "lakefile.toml": "73751ec01b08d8ddf21a6b98e4ef7d9bfff7ea4bb3161e8fa73b064d5b0e80dc"
+  }
+}

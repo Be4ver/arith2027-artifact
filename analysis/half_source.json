@@ -1,0 +1,11 @@
+{
+  "tested": 16384,
+  "survivors": 0,
+  "queries": 88010,
+  "largest_test": 347,
+  "at_first": 0,
+  "p_radius": 112000,
+  "q_radius": 205000,
+  "tolerance": 611,
+  "rho_minimum": "4608/15625"
+}
